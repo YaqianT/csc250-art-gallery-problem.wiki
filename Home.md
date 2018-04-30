@@ -24,13 +24,17 @@
 From Fisk's proof, the researchers have shown that there is an O(nlogn) algorithm for locating the set of [n/3] guards, so this problem is not so hard to solve. Though the condition of [n/3] would work for any polygonal gallery, it's not always necessary. For example, in the case of a simple hexagon, [6/3]=2, but only one guard is needed to guard this convex. Therefore, it is possible to find the minimal number of guards that is necessary for each gallery? Unfortunately, the proof by Dr. Lee and Dr. Lin in their paper published in 1986 had shown that the problem is NP-hard.
 
 ### Thereom: Minimal Vertex-Guarding Problem is NP-hard
-The minimum vertex guard problem for simply connected polygonal regions is NP-hard.
+The minimum vertex guard problem for simply connected simple polygonal regions is NP-hard.
 
 
 
-###
-* Proof Idea
 
+### Proof
+
+* #### Proof Idea
+  Vertex-Guard Problem can be polynomially reduced from 3-SAT by construction.
+* #### Literal Patterns, Clause Junctions, and Variable Patterns
+  
 
 
 
