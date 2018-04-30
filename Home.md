@@ -2,13 +2,17 @@
 ***
 ## Content
 
-1. Introduction to art gallery problems
+1. Introduction to Art Gallery Problems
    * Klee's Art Gallery Problem
    * Art Gallery Theorem
    * Fisk's Proof By Coloring
-2. Computational Complexity of Art Gallery Problem
+2. Computational Complexity of Art Gallery Problems
    * Proof Idea
-   * Literal and
+   * Proof
+      * Literal Patterns, Clause Junctions, and Variable Patterns
+      * Complete Construction
+   * Theorem and More
+3. Evaluation 
 
 ***
 
@@ -17,5 +21,8 @@ Though the condition of [n/3] is sufficient, it’s not always necessary. For ex
 
 
 ***
+ > Lemma 1: At least three vertices of C are required to cover the region defined by the pattern C.  
+     > Lemma 2: Only seven three-vertex covers exist that can cover the region defined by the pattern C.	
+
 
 ***
