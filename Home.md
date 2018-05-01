@@ -31,9 +31,15 @@ In 1978, a proof from the book was found by Steve Fisk. Fisk’s proof includes 
 >3. Place your guards at the vertices which have the minority color. If red is the least popular color of 3-coloring, by the properties of 3 coloring, each triangle contains a red vertex and a guard standing there can obviously watch over every part of that triangle. 
 
 
+Art gallery theorem 
+
+In response to Victor Klee, Vašek Chvátal first discovered and proved the following theorem:
+
+>“Every n-sided gallery needs at most [n/3] guards.” 
+
 From Fisk's proof, the researchers have shown that there is an O(nlogn) algorithm for locating the set of [n/3] guards, so this problem is not so hard to solve. Though the condition of [n/3] would work for any polygonal gallery, it's not always necessary. For example, in the case of a simple hexagon, [6/3]=2, but only one guard is needed to guard this convex. Therefore, it is possible to find the minimal number of guards that is necessary for each gallery? Unfortunately, the proof by Dr. Lee and Dr. Lin in their paper published in 1986 had shown that the problem is NP-hard.
 
-### Thereom: Minimal Vertex-Guarding Problem is NP-hard
+### Theorem: Minimal Vertex-Guarding Problem is NP-hard
 The minimum vertex guard problem for simply connected simple polygonal regions is NP-hard.
 
 
