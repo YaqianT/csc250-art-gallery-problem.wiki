@@ -1,0 +1,22 @@
+# Introduction
+
+## Klee's Art Gallery Problem
+
+In 1973, mathematician Victor Klee proposed the “Art Gallery Problem”:“Given the floor plan of any weirdly shaped art gallery with n walls, how many guards are needed so that every bit of wall is visible to a guard?”
+
+The gallery will be represented by a simple polygon. Guards are assumed to have a viewport of 360 degrees. Moreover, they can see as far as nothing is in their way, i.e until there is a wall blocking the view. Guards will be represented by points in the region enclosed by the polygon. Then, we need to find how many guards are needed to guard the whole polygon, i.e to view every point inside the polygon? And where should they be positioned?
+
+## Art Gallery Theorem 
+
+In response to Victor Klee, Vašek Chvátal first discovered and proved the following theorem:
+
+>“Every n-sided gallery needs at most [n/3] guards.” 
+
+
+## Fisk's Proof By Coloring
+In 1978, a proof from the book was found by Steve Fisk. Fisk’s proof includes three steps: 
+>1. To triangulate a polygon is to partition it into triangles using only diagonals which join pairs of vertices. 
+>2. Form a 3--coloring of the triangulation graph so that no two adjacent nodes have the same color.
+>3. Place your guards at the vertices which have the minority color. If red is the least popular color of 3-coloring, by the properties of 3 coloring, each triangle contains a red vertex and a guard standing there can obviously watch over every part of that triangle. 
+
+
