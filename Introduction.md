@@ -1,5 +1,3 @@
-# Introduction
-
 ## Klee's Art Gallery Problem
 
 In 1973, mathematician Victor Klee proposed the “Art Gallery Problem”:“Given the floor plan of any weirdly shaped art gallery with n walls, how many guards are needed so that every bit of wall is visible to a guard?”
