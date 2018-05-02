@@ -2,7 +2,7 @@
 
 ## Content
 
-1. Introduction to Art Gallery Problems
+1. Introduction
    * Klee's Art Gallery Problem
    * Art Gallery Theorem
    * Fisk's Proof By Coloring
