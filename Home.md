@@ -1,4 +1,4 @@
-# CSC250 Final Project: Computational Complexity of Art Gallery Problems
+# CSC250 Final Project
 
 ## Content
 
