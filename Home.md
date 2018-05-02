@@ -2,7 +2,7 @@
 
 ## Content
 
-1. Introduction to Art Gallery Problems
+1. Introduction
    * Klee's Art Gallery Problem
    * Art Gallery Theorem
    * Fisk's Proof By Coloring
@@ -60,7 +60,7 @@ The minimum vertex guard problem for simply connected simple polygonal regions i
   Vertex-Guard Problem can be polynomially reduced from 3-SAT by construction.
 * #### Literal Patterns, Clause Junctions, and Variable Patterns
   
-
+[[images/Clause Patterns.png=250x250]]
 
 
  > Lemma 1: At least three vertices of C are required to cover the region defined by the pattern C.
