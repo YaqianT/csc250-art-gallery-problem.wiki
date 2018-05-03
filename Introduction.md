@@ -17,7 +17,10 @@ In 1978, a proof from the book was found by Steve Fisk. Fisk’s proof includes 
 >2. Form a 3--coloring of the triangulation graph so that no two adjacent nodes have the same color.
 >3. Place your guards at the vertices which have the minority color. If red is the least popular color of 3-coloring, by the properties of 3 coloring, each triangle contains a red vertex and a guard standing there can obviously watch over every part of that triangle. 
 
+
 Since  every vertex of the polygonal curve was colored one of the three colors and we are told that there are total of v vertices, we know that R+Y+B=v. 
+
 And we have three numbers(R,Y, and B) that add up to v, so they can’t all three be bigger than v/3. In the other word, at least one of them must be less than or equal to v/3. 
+
 So, we have just discovered that there must be a color that is used less than or equal to v/3 times. If we look just from the vertices colored with that color, we can see the entire interior of the polygonal curve.  Thus, we are always able to see every point inside from less than or equal to v/3 vertices.  
 
