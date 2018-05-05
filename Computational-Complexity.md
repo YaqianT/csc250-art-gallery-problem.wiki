@@ -3,7 +3,7 @@ From Fisk's proof, the researchers have shown that there is an O(nlogn) algorith
 
 ### Minimal Vertex-Guarding Problem is NP-hard
 
-**Theorem: It is NP-hard to find the minimal number of guards that can watch an n-wall art gallery.**
+Theorem: It is NP-hard to find the minimal number of guards that can watch an n-wall art gallery.
 
 (Notice that this result applies to the simply connected simple polygon, which means that no two non-consecutive edges intersect and that it contains no holes. )
 
@@ -29,7 +29,7 @@ Then, by putting three literal patterns together, we can construct a clause. Sin
 * #### Variable Patterns
 [[images/Variable Patterns.png|height = 150px ]]
 
-Similarily, for each marked point in variable pattern, we must choose a vertex from ti1, ti2, ti3, ti5, ti6, or ti8 to cover it. In the final construction, one such pattern will exist per variable.
+Similarly, for each marked point in a variable pattern, we must choose a vertex from ti1, ti2, ti3, ti5, ti6, or ti8 to cover it. In the final construction, one such pattern will exist per variable.
 
 * #### Complete Construction
   STEP 1: Putting variable patterns and clause junctions together
