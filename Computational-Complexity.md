@@ -1,9 +1,9 @@
 ### Introduction
 From Fisk's proof, the researchers have shown that there is an O(nlogn) algorithm for locating the set of [n/3] guards, so this problem is not so hard to solve. Though the condition of [n/3] would work for any polygonal gallery, it's not always necessary. For example, in the case of a simple hexagon, [6/3]=2, but only one guard is needed to guard this convex. Therefore, it is possible to find the minimal number of guards that is necessary for each gallery? Unfortunately, the proof by Dr. Lee and Dr. Lin in their paper published in 1986 had shown that the problem is NP-hard.
 
-### Theorem: Minimal Vertex-Guarding Problem is NP-hard
+### Minimal Vertex-Guarding Problem is NP-hard
 
-**It is NP-hard to find the mininal number of guards that can watch an n-wall art gallery.**
+**Theorem: It is NP-hard to find the mininal number of guards that can watch an n-wall art gallery.**
 
 (Notice that this result applies to the simply connected simple polygon, which means that no two non-consecutive edges intersect and that it contains no holes. )
 
@@ -14,16 +14,17 @@ From Fisk's proof, the researchers have shown that there is an O(nlogn) algorith
 
 * #### Literal Patterns, Clause Junctions, and Variable Patterns
   
+[[images/Literal Patterns.png|height = 100px ]]
 
-[[images/Clause Patterns]]
+Firstly, we want to construct the literal patterns. The marked point is only visible for the guards in either vertex a or vertex b, and no other vertices would work. So we must select one of a or b in order to guard the gallery. 
 
- > Lemma 1: At least three vertices of C are required to cover the region defined by the pattern C.
+[[images/Truth.png|height = 100px]] [[images/False.png|height = 100px]]
 
+Secondly, according to our choice, we can assign truth value to the literal pattern. To be specific, if a is chosen chosen instead of b, the literal pattern is assigned to be "True"; otherwise, if b is chosen instead of a, the literal pattern is assigned to be "False."
 
+[[images/Clause Patterns.png|height = 200px ]]
 
- > Lemma 2: Only seven three-vertex covers exist that can cover the region defined by the pattern C.
-	
- > Lemma 3: The three vertices selected from the clause pattern C=A∨B∨D if and only if the truth values represented by the vertices give a true assignment.
+Then, by putting three literal patterns together, we can construct a clause.Since each marked point in each literal pattern needs a guard, at least three vertices of the clause are required to cover the region. Further, in order to guard the region R, at least one of the truth value (vertex a) in the literal patterns should be chosen. Therefore, the three vertices selected to guard the gallery must give a true assignment to the clause pattern C=A∨B∨D. 
 
 * #### Complete Construction
   STEP 1: Putting variable patterns and clause junctions together
