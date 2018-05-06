@@ -1,6 +1,13 @@
 ### Evaluation and discussion 
 
-There are some variation and extended discussion about Art Gallery Problem. 
+The corresponding computational complexity of the problem
+
+
+
+
+
+
+There are also some variation and extended discussion about Art Gallery Problem. 
 
 * ####  Mirror: 
 Consider a square room whose walls are mirrors, but whose vertices do not reflect any light. Prove that it is impossible to shine a light beam from a corner of the room which returns to the same corner.
