@@ -1,5 +1,5 @@
 ## Klee's Art Gallery Problem
-[[images/klee's art gallery pro.png|height=200hx]]
+[[images/klee's art gallery pro.png|height=200px]]
 
 In 1973, mathematician Victor Klee proposed the “Art Gallery Problem”:“Given the floor plan of any weirdly shaped art gallery with n walls, how many guards are needed so that every bit of wall is visible to a guard?”
 
@@ -20,9 +20,10 @@ In 1978, a proof from the book was found by Steve Fisk. Fisk’s proof includes 
 >2. Form a 3--coloring of the triangulation graph so that no two adjacent nodes have the same color.
 >3. Place your guards at the vertices which have the minority color. If red is the least popular color of 3-coloring, by the properties of 3 coloring, each triangle contains a red vertex and a guard standing there can obviously watch over every part of that triangle. 
 
-[[images/fisk's proof1.png|height=5hx]] 
-[[images/fisk's proof2.png|height=5hx]]
-[[images/fisk's proof3.png|height=5hx]]
+[[images/fisk's proof1.png|height=180px]] 
+[[images/fisk's proof2.png|height=180px]]
+[[images/fisk's proof3.png|height=180px]]
+
 
 Since  every vertex of the polygonal curve was colored one of the three colors and we are told that there are total of v vertices, we know that R+Y+B=v. 
 
