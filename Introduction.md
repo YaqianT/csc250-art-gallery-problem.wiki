@@ -10,7 +10,7 @@ In response to Victor Klee, Vašek Chvátal first discovered and proved the foll
 
 >“Every n-sided gallery needs at most [n/3] guards.” 
 
-Suppose we have a polygonal closed curve in the plane with v vertices. Then there are v/3 vertices from which it is possible to view every point on the interior of the curve. If v/3 is not an integer, then the number of vertices we need is the biggest integer less than v/3. 
+Suppose we have a polygonal closed curve in the plane with n vertices. Then there are n/3 vertices from which it is possible to view every point on the interior of the curve. If n/3 is not an integer, then the number of vertices we need is the biggest integer less than n/3. 
 
 ## Fisk's Proof By Coloring
 In 1978, a proof from the book was found by Steve Fisk. Fisk’s proof includes three steps: 
