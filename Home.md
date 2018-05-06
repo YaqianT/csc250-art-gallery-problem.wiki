@@ -11,9 +11,6 @@
    * Introduction
    * Thereom: Minimal Vertex-Guarding Problem is NP-hard
    * Proof
-      * Proof Idea
-      * Literal Patterns, Clause Junctions, and Variable Patterns
-      * Complete Construction
    * Extension of the theorem
 
 [3. Evaluation](https://github.com/YaqianT/csc250-art-gallery-problem/wiki/Evaluation) 
