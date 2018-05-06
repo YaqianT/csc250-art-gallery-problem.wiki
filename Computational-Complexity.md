@@ -10,7 +10,7 @@ Theorem: It is NP-hard to find the minimal number of guards that can watch an n-
 ### Proof
 
 * #### Proof Idea
- ** Vertex-Guard Problem can be polynomially reduced from 3-SAT by construction.**
+ Vertex-Guard Problem can be polynomially reduced from 3-SAT by construction.
 
 * #### Literal Patterns and Clause Junctions
   
