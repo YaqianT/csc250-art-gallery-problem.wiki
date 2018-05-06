@@ -7,6 +7,8 @@ Consider a square room whose walls are mirrors, but whose vertices do not reflec
 
 Is it possible to trap light from a point source in the plane with a finite number of disjoint line segment mirrors? 
 
+As in the figure, we might be able to see all points inside the galley by using mirrors. How can be prove visibility always exists? 
+
 * #### With holes: 
 How many guards are required if the art gallery with n sides and one polygonal hole? 
  
