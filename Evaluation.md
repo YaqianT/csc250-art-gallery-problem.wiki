@@ -1,4 +1,4 @@
-### Evaluation&Discussion 
+### Evaluation and discussion 
 
 There are some variation and extended discussion about Art Gallery Problem. 
 
