@@ -18,13 +18,13 @@ Our proof only studied on the "simply polygon" which doesn't contain any holes. 
 
 ### Gallery with curved-walls
 
-What if the gallery has curved-walls instead of straight line? We think that if the wall curves out the polygon, the change wouldn't affect the visibility of the guard, but if the wall curves into the polygon, the visibility of the guard would affected. The problem might can be solved by decomposing a "curved-in" wall into two straight lines and thus transform it into the case of polygonal gallery. If this assumption holds, it's likely that the minimal vertex guard problem is also NP-hard.
+What if the gallery has curved-walls instead of straight line? We think that if the wall curves out the polygon, the change wouldn't affect the visibility of the guard, but if the wall curves into the polygon, the visibility of the guard would be affected. The problem might can be solved by decomposing a "curved-in" wall into two straight lines and thus transform it into the case of the polygonal gallery. If this assumption holds, it's likely that the minimal vertex guard problem is also NP-hard.
 
 [[images/Curve.JPG|height = 200px ]] [[images/Decomposition.JPG|height = 200px ]]
 
 ### Zookeeper's problem 
 
-As the art gallery problem considers how the interior of the polygon can be guarded, zookeeper's problem examines how a polygon can be guarded from the exterior. In terms of its computational complexity, we think it's likely that the zookeepr's problem can be reduced from the art gallery problem, so we guess it's also NP-hard.
+As the art gallery problem considers how the interior of the polygon can be guarded, zookeeper's problem examines how a polygon can be guarded from the exterior. In terms of its computational complexity, we think it's likely that the zookeeper's problem can be reduced from the art gallery problem, so we guess it's also NP-hard.
 
 Thinking exercise:
 
@@ -35,11 +35,12 @@ Given a simple polygon P and a set S of convex disjoint convex polygons inside P
 
 [[images/Discussion mirror.png|height = 200px ]]
 
-What if the edges of the polygon is minor instead of wall, let's consider a square room whose walls are mirrors, but whose vertices do not reflect any light. Prove that it is impossible to shine a light beam from a corner of the room which returns to the same corner. Is it possible to trap light from a point source in the plane with a finite number of disjoint line segment mirrors? 
+What if the edges of the polygon is minor instead of the wall, let's consider a square room whose walls are mirrors, but whose vertices do not reflect any light. Prove that it is impossible to shine a light beam from a corner of the room which returns to the same corner. Is it possible to trap light from a point source in the plane with a finite number of disjoint line segment mirrors? 
 
-We might be able to see all points inside the galley by using mirrors. How can be prove visibility always exists? 
+We might be able to see all points inside the galley by using mirrors. How can we prove visibility always exists? 
 
-Also, after reflection, the imagine may become indistinguishable since the light loses intensity. How can we determine the reflection times? 
+Also, after reflection, the image may become indistinguishable since the light loses intensity. How can we determine the reflection times? 
 
+##  Guarding an art gallery in the reality
 
- 
+Though the minimal vertex-guard problem is proven to be NP-hard, which means that it's extremely difficult to find the optimized solution, the galleries in the real world are well-guarded even without finding this optimized solution. Therefore, it's interesting to consider that a theoretical result isn't necessarily useful in the real world context. 
