@@ -6,4 +6,4 @@ Researched about the background of the art gallery problem and focused on compre
 
 * #### Suzie Xi:
  
-Researched extensively about the background of Art Gallery Problem, including Chvátal's Art Gallery Theorem, Lemma 1&2&3 of Fisk's proof. Used Github to work on the "Introduction" and "Evaluation" sections of the webpage. Researched the related extension of Art Gallery Problem, for example, Zookeeper's Problem. 
+Researched extensively about the background of Art Gallery Problem, including Chvátal's Art Gallery Theorem, Lemma 1&2&3 of Fisk's proof. Used Github to work on the "Introduction" and "Evaluation" sections of the webpage. Researched the related extension of Art Gallery Problem, for example, Zookeeper's Problem and Gallery with mirrors. 
