@@ -9,9 +9,7 @@
 
 [2. Computational Complexity of Art Gallery Problems](https://github.com/YaqianT/csc250-art-gallery-problem/wiki/Computational-Complexity)
    * Introduction
-   * Thereom: Minimal Vertex-Guarding Problem is NP-hard
-   * Proof
-   * Extension of the theorem
+   * Thereom: Minimal Vertex Guard Problem is NP-hard
 
 [3. Evaluation](https://github.com/YaqianT/csc250-art-gallery-problem/wiki/Evaluation) 
 
