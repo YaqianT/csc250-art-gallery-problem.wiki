@@ -29,19 +29,33 @@ Then, by putting three literal patterns together, we can construct a clause. Sin
 * #### Variable Patterns
 [[images/Variable Patterns.png|height = 150px ]]
 
-Similarly, for each marked point in a variable pattern, we must choose a vertex from ti1, ti2, ti3, ti5, ti6, or ti8 to cover it. In the final construction, one such pattern will exist per variable.
+Similarly, for each marked point in a variable pattern, we must choose a vertex from ti1, ti2, ti3, ti5, ti6, or ti8 to cover it. For convenience, We'll refer to the polygonal regions of the variable patterns as the "wells."
 
 * #### Complete Construction
-  STEP 1: Putting variable patterns and clause junctions together
+**STEP 1: Putting variable patterns and clause junctions together**
 
-  STEP 2: Augmenting variable patterns with “spikes”
+[[images/Put Together.png|height = 200px ]]
 
-  STEP 3: Replacing spikes by polygonal regions
+Each variable pattern corresponds to a literal pattern. The vertex w is able to guard all the areas of the variable patterns except for the spiky region △ti1 ti2 ti3. The vertex w at the upper left corner of the large rectangle can watch all the wells of the variable patterns.
 
- > Lemma 4: At least K = 3m + n + 1 vertices are needed for covering the simply connected polygonal region.
+**STEP 2: Augmenting variable patterns with polygonal regions**
 
- > Lemma 5: The minimum number of vertices needed to cover the simply connected polygonal region is K = 3m + n + 1 if and only if C is satisfiable.
+[[images/Spike.png|height = 200px ]]
 
+At this stage, it's still possible for the same literal in different clauses to be true and false at the same time. Therefore, the spikes and the polygonal regions in order to force the truth value of the same literal pattern to agree on each other. The two polygonal regions can only be watched by ah1, ah3, ti5, or ti8, and no other vertex would work. 
+
+[[images/Agreement.png|height = 200px]]
+
+To be specific, one right well of the variable pattern represent T, and the left well represents F. Without loss of generality, if and only if the truth value of the same literal patterns is all true, all the spikes on the right well can be guarded by the guards on the vertex of the clause patterns. Thus, only one additional guard is needed to be placed on the right corner vertex of the other well to guard its own spikes. Alternatively, if the truth value of the same literal pattern contradicts, more than one guard is needed, and therefore the number of guard is no longer the minimal as we wanted.
+
+
+ > Lemma 4: At least K = 3m + n + 1 vertices are needed for covering the simply connected polygonal region. (m is the number of literal patterns; n is the number of the variable patterns.)
+
+As we have illustrated before, 3m+n guards are necessary and sufficient to guard all the regions of the variable patterns and the spikes literal patterns, and one more guard is needed to be placed on the vertex of the upper left corner w to watch the large rectangular regions and the wells. Thus, the minimal number of guards is K= 3m+n+1.
+
+
+
+Thus, we have shown that the problem of minimal vertex guard can be
 
 
 
