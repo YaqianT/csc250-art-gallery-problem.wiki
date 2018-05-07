@@ -43,4 +43,8 @@ Also, after reflection, the image may become indistinguishable since the light l
 
 ##  Guarding an art gallery in the reality
 
-Though the minimal vertex-guard problem is proven to be NP-hard, which means that it's extremely difficult to find the optimized solution, the galleries in the real world are well-guarded even without finding this optimized solution. Therefore, it's interesting to consider that a theoretical result isn't necessarily useful in the real world context. 
+Though the minimal vertex-guard problem is proven to be NP-hard, which means that it's extremely difficult to find the optimized solution, the galleries in the real world are well-guarded even without finding this optimized solution. 
+
+Further, the art gallery problem assumes that the layout of the gallery is determined and then trying to find the set of guards from this fixed assumption. However, in the actual construction of a gallery, the layout would never be weirdly-shaped like this since the safety reason has been taking into consideration.
+
+Therefore, it's interesting to consider that this seeming application problem by name is actually theoretical--Art Gallery Problem doesn't help to guard a real gallery.
