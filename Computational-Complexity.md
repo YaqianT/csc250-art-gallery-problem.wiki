@@ -61,6 +61,8 @@ As we have illustrated before, 3m+n guards are necessary and sufficient to guard
 
 Finally, we only need to prove that our construction meet the requirement of a satisfiable 3-SAT boolean. Suppose that there is a satisfiable boolean, we can firstly assign 3m guards to the vertices of each literal pattern according to the truth value. Then, n guards can be assigned to T or F of the variable pattern accordingly. At last, one additional guard can be placed on w in order to guard the whole region.
 
+[[images/Example.png|height = 250px]]
+
 Since we only need to go through each literal once, there must be a polynomial algorithm to complete the transformation. So we have shown that the problem of minimal vertex guard can be polynomially transformed from 3-SAT problem, and thus it is NP-hard because 3-SAT is proven to be NP-hard.
 
 
