@@ -2,7 +2,7 @@ We have read the research paper together and met regularly to discuss the presen
 
 * #### Yaqian Tang: 
 
-Researched about the background of the art gallery problem and focused on comprehending and rephrasing the complex proof that the vertex guard problem is NP-hard. Set up the structure of the website and worked on the "Computational Complexity" section.
+Researched about the background of the art gallery problem and focused on comprehending and rephrasing the complex proof that the vertex guard problem is NP-hard. Set up the structure of the website and worked on the "Computational Complexity" as well as "Evaluation" sections.
 
 * #### Suzie Xi:
  
